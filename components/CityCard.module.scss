@@ -1,0 +1,129 @@
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.deleteBtn {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: rgba(255, 0, 0, 0.1);
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 24px;
+  color: #e53e3e;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background: rgba(255, 0, 0, 0.2);
+    transform: scale(1.1);
+  }
+}
+
+.cityName {
+  margin-bottom: 1rem;
+
+  h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+    color: #2d3748;
+  }
+
+  span {
+    color: #718096;
+    font-size: 0.9rem;
+  }
+}
+
+.weatherMain {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+
+  img {
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+  }
+}
+
+.temp {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #2d3748;
+}
+
+.description {
+  text-align: center;
+  color: #4a5568;
+  text-transform: capitalize;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.detailItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.5rem;
+  background: #f7fafc;
+  border-radius: 8px;
+
+  span {
+    font-size: 0.75rem;
+    color: #718096;
+    margin-bottom: 0.25rem;
+  }
+
+  strong {
+    font-size: 0.9rem;
+    color: #2d3748;
+  }
+}
+
+.refreshBtn {
+  width: 100%;
+  padding: 0.75rem;
+  background: #4299e1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+
+  &:hover:not(:disabled) {
+    background: #3182ce;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: #718096;
+}
